@@ -1,0 +1,47 @@
+project:
+  name: recommendation-system-benchmark
+  random_state: 42
+paths:
+  data_dir: data
+  models_dir: models
+  outputs_dir: outputs
+schema:
+  user_id: null
+  item_id: null
+  timestamp: null
+  rating: null
+  event_type: null
+  category: null
+  brand: null
+  price: null
+  session_id: null
+  user_metadata: []
+  item_metadata: []
+preprocessing:
+  min_user_interactions: 2
+  min_item_interactions: 1
+  test_size: 0.2
+  negative_samples: 3
+  implicit_event_weights:
+    view: 1.0
+    click: 2.0
+    add_to_cart: 4.0
+    purchase: 8.0
+models:
+  top_k: 10
+  matrix_factors: [16, 32]
+  knn_neighbors: 40
+  neural:
+    embedding_dim: 32
+    epochs: 2
+    batch_size: 256
+    learning_rate: 0.001
+ranking:
+  enabled: true
+  model: lightgbm
+reranking:
+  diversity_lambda: 0.25
+  freshness_boost: 0.05
+api:
+  default_k: 10
+  model_artifact: models/benchmark.joblib

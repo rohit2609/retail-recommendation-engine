@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: recommender-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: recommender-api
+  template:
+    metadata:
+      labels:
+        app: recommender-api
+    spec:
+      containers:
+        - name: recommender-api
+          image: recommender-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: recommender-api
+spec:
+  type: ClusterIP
+  selector:
+    app: recommender-api
+  ports:
+    - port: 80
+      targetPort: 8000

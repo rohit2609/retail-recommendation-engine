@@ -1,0 +1,28 @@
+{
+  "user_id": "u0000",
+  "known_user": true,
+  "category_affinity": {
+    "grocery": 1.4882387614205557,
+    "electronics": 1.469430992315308,
+    "home": 0.8637515466833596,
+    "baby": 0.3854148466847481,
+    "fresh": 0.33198531032701195,
+    "fashion": 0.09212300378847657,
+    "beauty": 0.07183860068931329
+  },
+  "brand_affinity": {
+    "Private Label": 1.9290188351976865,
+    "Pampers": 1.162250688540974,
+    "Apple": 0.47735477140192195,
+    "Samsung": 0.4582353759707509,
+    "Carrefour": 0.4060704682477164,
+    "L'Oreal": 0.2698529225497234
+  },
+  "price_affinity": {
+    "avg": 32.34421052631579,
+    "median": 19.92
+  },
+  "time_of_day_preference": {
+    "0": 19
+  }
+}

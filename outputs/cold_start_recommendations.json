@@ -1,0 +1,52 @@
+[
+  {
+    "item_id": "i00183",
+    "score": 10.89136780267837,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00490",
+    "score": 10.862645604338217,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00152",
+    "score": 9.09519927524398,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00396",
+    "score": 9.033970688105816,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00339",
+    "score": 9.006097897247452,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00289",
+    "score": 8.786061943655374,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00386",
+    "score": 8.473882860179414,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00223",
+    "score": 8.424241070667824,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00282",
+    "score": 8.370972191130303,
+    "strategy": "metadata_popularity"
+  },
+  {
+    "item_id": "i00136",
+    "score": 8.27614382820765,
+    "strategy": "metadata_popularity"
+  }
+]

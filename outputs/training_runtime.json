@@ -1,0 +1,46 @@
+[
+  {
+    "model": "popularity",
+    "training_time_seconds": 0.007542833001934923
+  },
+  {
+    "model": "popularity",
+    "training_time_seconds": 0.00821008300408721
+  },
+  {
+    "model": "item_knn",
+    "training_time_seconds": 0.008433167007751763
+  },
+  {
+    "model": "item_knn",
+    "training_time_seconds": 0.009534291995805688
+  },
+  {
+    "model": "user_knn",
+    "training_time_seconds": 0.015251500008162111
+  },
+  {
+    "model": "matrix_factorization",
+    "training_time_seconds": 0.014012125000590459
+  },
+  {
+    "model": "matrix_factorization",
+    "training_time_seconds": 0.019374041992705315
+  },
+  {
+    "model": "neural_cf",
+    "training_time_seconds": 1.0730419579922454
+  },
+  {
+    "model": "two_tower",
+    "training_time_seconds": 0.009158957996987738
+  },
+  {
+    "model": "lightfm_hybrid",
+    "training_time_seconds": 0.01302962499903515
+  },
+  {
+    "model": "sequential_gru4rec",
+    "training_time_seconds": 0.8622905000083847
+  }
+]

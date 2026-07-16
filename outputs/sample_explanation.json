@@ -1,0 +1,19 @@
+{
+  "user_id": "u0000",
+  "item_id": "i00023",
+  "reasons": [
+    "matches preferred category: baby",
+    "ranked using collaborative signal, popularity, recency, and metadata features"
+  ],
+  "similar_products_signal": 14,
+  "feature_importance": {
+    "retrieval_score": 256.0,
+    "item_popularity": 103.0,
+    "item_unique_users": 86.0,
+    "item_avg_weight": 213.0,
+    "user_interactions": 140.0,
+    "user_unique_items": 108.0,
+    "user_avg_weight": 309.0,
+    "price": 285.0
+  }
+}

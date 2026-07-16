@@ -1,0 +1,97 @@
+{
+  "row_count": 8000,
+  "column_count": 12,
+  "schema": {
+    "user_id": "user_id",
+    "item_id": "item_id",
+    "timestamp": "timestamp",
+    "rating": "rating",
+    "event_type": "event_type",
+    "category": "category",
+    "brand": "brand",
+    "price": "price",
+    "session_id": "session_id",
+    "user_metadata": [],
+    "item_metadata": []
+  },
+  "missing_values": {
+    "user_id": 0,
+    "item_id": 0,
+    "timestamp": 0,
+    "event_type": 0,
+    "rating": 0,
+    "session_id": 0,
+    "device": 0,
+    "location": 0,
+    "category": 0,
+    "brand": 0,
+    "price": 0,
+    "inventory": 0
+  },
+  "duplicate_rows": 0,
+  "unique_users": 250,
+  "unique_items": 500,
+  "interaction_density": 0.064,
+  "sparsity": 0.9359999999999999,
+  "user_activity": {
+    "count": 250.0,
+    "mean": 32.0,
+    "std": 4.947921554637197,
+    "min": 19.0,
+    "50%": 32.0,
+    "90%": 39.0,
+    "99%": 42.50999999999999,
+    "max": 45.0
+  },
+  "item_popularity": {
+    "count": 500.0,
+    "mean": 16.0,
+    "std": 4.667716267116137,
+    "min": 5.0,
+    "50%": 16.0,
+    "90%": 22.0,
+    "99%": 29.0,
+    "max": 32.0
+  },
+  "timestamp": {
+    "missing_or_invalid": 0,
+    "min": "2025-01-01 00:00:00",
+    "max": "2025-12-31 00:00:00",
+    "is_monotonic": false
+  },
+  "rating": {
+    "count": 8000.0,
+    "mean": 1.750625,
+    "std": 1.146233545483903,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 1.0,
+    "75%": 2.0,
+    "max": 5.0
+  },
+  "event_type_distribution": {
+    "view": 4601,
+    "click": 2295,
+    "add_to_cart": 706,
+    "purchase": 398
+  },
+  "category_distribution": {
+    "home": 1383,
+    "baby": 1340,
+    "electronics": 1143,
+    "fresh": 1085,
+    "fashion": 1074,
+    "grocery": 1029,
+    "beauty": 946
+  },
+  "brand_distribution": {
+    "L'Oreal": 1220,
+    "Unilever": 1066,
+    "Apple": 1033,
+    "Nestle": 1025,
+    "Carrefour": 1010,
+    "Private Label": 987,
+    "Pampers": 915,
+    "Samsung": 744
+  }
+}
